@@ -1,9 +1,0 @@
-{
-  "redirects": [
-    {
-      "source": "/(.*)",
-      "destination": "https://aristech.tech/$1",
-      "permanent": true
-    }
-  ]
-}
