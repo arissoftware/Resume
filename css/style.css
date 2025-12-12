@@ -71,6 +71,9 @@ a {
   color: hsl(240, 100%, 50%);
   text-decoration: none;
 }
+.bio {
+  text-align: justify;
+}
 footer {
   text-align: center;
   padding: 10px;
