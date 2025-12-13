@@ -80,3 +80,39 @@ footer {
   background-color: hsl(140, 40%, 60%);
   color: white;
 }
+
+a:link {
+  color: palevioletred;
+  background-color: cyan;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+a:hover {
+  background-color: blue;
+  color: white;
+}
+
+a:active {
+  background-color: brown;
+  color: black;
+}
+
+a:visited {
+  background-color: aliceblue;
+  color: brown;
+}
+
+.profile {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* .profile {
+  text-align: center;
+}
+
+p.profile a {
+  margin: 0 16px;
+} */
